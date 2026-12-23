@@ -6,7 +6,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**.
 
 1. **[itch.io, $10 once](https://srdjankotarlic.itch.io/materials-stream-deck-mac)**: download right after payment.
 2. **[Gumroad, $10 once](https://kotagimna.gumroad.com/l/materials-stream-deck)**: download right after payment.
-3. **[GitHub Sponsors, $10 once](https://github.com/sponsors/srdjankotarlic)**: use a personal GitHub account and wait for the invitation to the download repository.
+3. **[GitHub Sponsors, $10 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=701662)**: use a personal GitHub account and wait for the invitation to the download repository.
 
 [Try 20 window keys free](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-materials/) · [All 729 functions](https://srdjankotarlic.github.io/stream-deck-materials/functions.html)
 
@@ -35,6 +35,8 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**.
 - 5 icon packs, 755 icons
 - A setup guide and a searchable list of every function
 
+Double-click a `.streamDeckPlugin` file and confirm with Install. The GitHub download is one ZIP, so unzip it first.
+
 ## Try it free first
 
 **Papercut Free** has 20 window keys. Get it from the [latest release](../../releases/latest), double-click the file and confirm with Install. It can stay installed next to the full version.
@@ -59,6 +61,8 @@ No. Weather keys send the city to Open-Meteo, Public IP asks ipify, and ping or 
 
 ### What was it tested on?
 An Apple silicon Mac with macOS 27 and Stream Deck 8.0. It also contains code for Intel Macs, which has not been tried on an Intel machine.
+
+Keys for Apple Music, Spotify, meeting apps, sleep, restart and shutdown, and the dials of Stream Deck +, were checked in automated tests and not in live use.
 
 ### Is it a subscription?
 No. $10 once.
