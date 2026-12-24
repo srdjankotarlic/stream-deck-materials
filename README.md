@@ -1,32 +1,43 @@
-# Materials: 5 Stream Deck plugins for Mac, 729 functions
+![A Stream Deck XL with Materials keys on a wooden desk](docs/images/hero.jpg)
 
-**Run your Mac from an Elgato Stream Deck, for US$10 once.** Tile windows, convert photos, switch speakers, take screenshots, start timers and see your CPU on a key. Each of the five plugins is drawn as a different material: iron, cut paper, felt, candy and a flip-dot board. macOS 13 or newer.
+# 729 Mac functions for your Stream Deck
 
-By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**.
+Materials is five Stream Deck plugins for macOS. Windows, files, sound, screens and timers. **$10 once.**
 
-1. **[itch.io, $10 once](https://srdjankotarlic.itch.io/materials-stream-deck-mac)**: download right after payment.
-2. **[Gumroad, $10 once](https://kotagimna.gumroad.com/l/materials-stream-deck)**: download right after payment.
-3. **[GitHub Sponsors, $10 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=701662)**: use a personal GitHub account and wait for the invitation to the download repository.
+**[Buy on itch.io](https://srdjankotarlic.itch.io/materials-stream-deck-mac)** · **[Buy on Gumroad](https://kotagimna.gumroad.com/l/materials-stream-deck)** · **[Buy with GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=701662)**
 
 [Try 20 window keys free](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-materials/) · [All 729 functions](https://srdjankotarlic.github.io/stream-deck-materials/functions.html)
 
-![Materials keys changing from iron to paper, felt, candy and flip-dots](images/materials.gif)
+itch.io and Gumroad give you the download right after payment. With GitHub Sponsors you use a personal GitHub account and wait for the invitation to the download repository.
+
+![The 32 keys of a Stream Deck change from one Materials plugin to the next](docs/images/materials.gif)
 
 ## The five plugins
 
-| Plugin | What it controls | Functions |
-| --- | --- | --- |
-| **Forge** | Power, displays, external monitors over DDC, network, live gauges, 46 pages of System Settings | 154 |
-| **Papercut** | Window positions, tiling, saved layouts, desktops, tabs, apps | 135 |
-| **Stitch** | Folders, Finder, photo and video conversion, tags, clipboard, text | 167 |
-| **Jelly** | Sound, microphone, Apple Music and Spotify, screenshots, recording, test signals, meetings | 136 |
-| **Flipdot** | Clocks, timers, web, developer tools, weather, dice | 137 |
+### Papercut, 135 functions
+![Papercut on a Stream Deck XL in front of a monitor](docs/images/papercut.jpg)
 
-| | |
-| --- | --- |
-| ![Forge: CPU, battery, network and display keys for Stream Deck on Mac](images/forge.png) | ![Papercut: window tiling keys for Stream Deck on Mac](images/papercut.png) |
-| ![Stitch: file conversion and clipboard keys for Stream Deck on Mac](images/stitch.png) | ![Jelly: volume, microphone and screenshot keys for Stream Deck on Mac](images/jelly.png) |
-| ![Flipdot: clock, timer and developer keys for Stream Deck on Mac](images/flipdot.png) | ![Keys from all five Materials plugins](images/materials.png) |
+Send a window to any of thirty positions, tile everything that is open, save three layouts, switch desktops and apps.
+
+### Forge, 154 functions
+![Forge on a Stream Deck +, with brightness and volume on the dials](docs/images/forge.jpg)
+
+CPU, memory, battery and network speed that stay on the key. Dark Mode, Wi-Fi, external monitors over DDC and 46 pages of System Settings.
+
+### Stitch, 167 functions
+![Stitch on a Stream Deck XL](docs/images/stitch.jpg)
+
+Select a file in Finder and press a key: JPEG, PNG, HEIC, PDF or a smaller video. Also folders, tags, the clipboard and text.
+
+### Jelly, 136 functions
+![Jelly on a Stream Deck +, with volume on the dials](docs/images/jelly.jpg)
+
+Volume, speakers, microphone, Apple Music and Spotify, screenshots, recording, test signals and meetings.
+
+### Flipdot, 137 functions
+![Flipdot on a Stream Deck XL](docs/images/flipdot.jpg)
+
+Clocks, timers, weather, web and developer tools.
 
 ## In the download
 
@@ -37,9 +48,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**.
 
 Double-click a `.streamDeckPlugin` file and confirm with Install. The GitHub download is one ZIP, so unzip it first.
 
-## Try it free first
-
-**Papercut Free** has 20 window keys. Get it from the [latest release](../../releases/latest), double-click the file and confirm with Install. It can stay installed next to the full version.
+**Papercut Free** has 20 window keys. Get it from the [latest release](../../releases/latest). It can stay installed next to the full version.
 
 ## Requirements
 
@@ -71,10 +80,8 @@ No. $10 once.
 
 [Open an issue](../../issues) with the key you pressed, what it showed, and your macOS and Stream Deck versions.
 
-## More Stream Deck tools
-
-[Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) for OBS Studio, vMix, Resolume and DaVinci Resolve.
+Made by [Srdjan Kotarlic](https://github.com/srdjankotarlic), who also makes the [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) for OBS Studio, vMix, Resolume and DaVinci Resolve.
 
 ---
 
-This repository holds the website and the free plugin. The paid plugins are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
+Desk photographs by Josh Sorenson on Pexels, with our key artwork placed on the keys. The films are 3D scenes. This repository holds the website and the free plugin. The paid plugins are not open source. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.
