@@ -1,4 +1,4 @@
-![A Stream Deck XL with Materials keys on a wooden desk](docs/images/hero.jpg)
+![The 32 keys of a Stream Deck change from one Materials plugin to the next](docs/images/materials.gif)
 
 # 729 Mac functions for your Stream Deck
 
@@ -10,7 +10,7 @@ Materials is five Stream Deck plugins for macOS. Windows, files, sound, screens 
 
 itch.io and Gumroad give you the download right after payment. With GitHub Sponsors you use a personal GitHub account and wait for the invitation to the download repository.
 
-![The 32 keys of a Stream Deck change from one Materials plugin to the next](docs/images/materials.gif)
+![A studio desk with a Stream Deck XL running Materials](docs/images/wide.jpg)
 
 ## The five plugins
 
