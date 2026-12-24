@@ -1,3 +1,5 @@
+<img src="docs/images/icon-512.png" width="160" height="160" alt="Materials logo">
+
 ![The 32 keys of a Stream Deck change from one Materials plugin to the next](docs/images/materials.gif)
 
 # 729 Mac functions for your Stream Deck
