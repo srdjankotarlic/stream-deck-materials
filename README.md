@@ -12,7 +12,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director
 
 [20 window keys free](../../releases/latest) · [Website](https://srdjankotarlic.github.io/stream-deck-materials/) · [All 729 functions](https://srdjankotarlic.github.io/stream-deck-materials/functions.html) · [FAQ](#faq)
 
-![Stream Deck XL on a desk with keys from all five Materials plugins](images/stream-deck-mac-toolkit.jpg)
+![Stream Deck + on a wooden desk with Stream Deck Mac Toolkit keys and dials for volume, microphone, music and brightness](images/stream-deck-mac-toolkit.jpg)
 
 ![What is inside Stream Deck Mac Toolkit](images/inside.png)
 
@@ -59,7 +59,7 @@ Volume, speakers, microphone, music, screenshots and screen recording. One key c
 
 Clocks, timers and weather on dots that turn over. Developer keys tell you if a port is busy or a site is up.
 
-![Stream Deck XL on a desk with Papercut window keys](images/stream-deck-mac-toolkit-desk.jpg)
+![Stream Deck XL with keys from all five Stream Deck Mac Toolkit plugins](images/stream-deck-mac-toolkit-desk.jpg)
 
 ## Buy and download
 
