@@ -1,0 +1,20 @@
+
+<p><strong>Stream Deck Mac Toolkit.</strong> Five Stream Deck plugins for macOS with 729 functions in one purchase. In the Stream Deck app the set is called Materials.</p>
+<p><a href="https://srdjankotarlic.github.io/stream-deck-materials/functions.html">See all 729 functions</a></p>
+<p><strong>Papercut, 135.</strong> Send a window to any of thirty positions, tile everything that is open, save three layouts, switch desktops and apps.</p>
+<p><strong>Forge, 154.</strong> CPU, memory, battery and network speed that stay on the key. Dark Mode, Wi-Fi, external monitors and 46 pages of System Settings.</p>
+<p><strong>Stitch, 167.</strong> Select a file in Finder and press a key: JPEG, PNG, HEIC, PDF or a smaller video. Also folders, tags, the clipboard and text.</p>
+<p><strong>Jelly, 136.</strong> Volume, speakers, microphone, Apple Music and Spotify, screenshots, recording and meetings.</p>
+<p><strong>Flipdot, 137.</strong> Clocks, timers, weather, web and developer tools.</p>
+<h3>In the download</h3>
+<ul><li>5 plugins</li><li>6 ready-made profiles for Stream Deck XL</li><li>755 icons</li><li>Setup guide and a searchable list of every function</li></ul>
+<h3>What you need</h3>
+<ul><li>A Mac with macOS 13 or newer. It does not run on Windows.</li><li>Stream Deck app 6.6 or newer</li><li>Any Stream Deck. The ready-made profiles are for Stream Deck XL. On other models, drag functions onto your keys.</li><li>A monitor with DDC, for the external monitor keys</li></ul>
+<h3>Questions</h3>
+<p><strong>Can I try it first?</strong> Yes. <a href="https://github.com/srdjankotarlic/stream-deck-materials/releases/latest">Papercut Free</a> has 20 window keys.</p>
+<p><strong>Which permissions does it need?</strong> macOS asks the first time a key needs one: Accessibility for moving windows, Automation for Finder and Music, Screen Recording for screenshots.</p>
+<p><strong>What was it tested on?</strong> An Apple silicon Mac with macOS 27 and Stream Deck 8.0. It also contains code for Intel Macs, which has not been tried on an Intel machine. Keys for Apple Music, Spotify, meeting apps, sleep, restart and shutdown, and the dials of Stream Deck +, were checked in automated tests and not in live use.</p>
+<p><strong>Is it a subscription?</strong> No. $8 once.</p>
+<h3>More for your Stream Deck</h3>
+<ul><li><a href="https://kotagimna.gumroad.com/l/stream-deck-mega-pack">Stream Deck Mega Pack</a>: OBS Studio, vMix, Resolume, DaVinci Resolve and ATEM, 1,200 keys for Windows and Mac, $6</li><li><a href="https://kotagimna.gumroad.com/l/kerf-stream-deck">Stream Deck Mac Control</a>: 127 Mac functions with ready pages, $7</li><li><a href="https://kotagimna.gumroad.com/l/werewolf-stream-deck">Stream Deck Werewolf</a>: horror and game night keys, $5</li><li><a href="https://kotagimna.gumroad.com/l/kerf-live">Stream Deck Live Icons</a>: 176 icons for OBS, Twitch and VTubers, $4.99</li></ul>
+<p>Desk photographs by Josh Sorenson on Pexels, with our key artwork placed on the keys. Not affiliated with or endorsed by Apple, Elgato/Corsair, Spotify or the makers of the apps and sites the keys open.</p>
